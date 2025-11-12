@@ -18,32 +18,32 @@ ModelImporter:
       type: UnityEngine:Texture2D
       assembly: UnityEngine.CoreModule
       name: Ch22_1001_Diffuse
-    second: {fileID: 2800000, guid: 898d5ea387a9dce4c91e7a7f1b54cf3d, type: 3}
+    second: {fileID: 2800000, guid: 0ea866520a6cbef45ae3b199dbc71b7a, type: 3}
   - first:
       type: UnityEngine:Texture2D
       assembly: UnityEngine.CoreModule
       name: Ch22_1001_Glossiness
-    second: {fileID: 2800000, guid: 1a59af7bea26cf6469fe68aade3e7064, type: 3}
+    second: {fileID: 2800000, guid: 51952fa03d0707f46bed1049f28f233f, type: 3}
   - first:
       type: UnityEngine:Texture2D
       assembly: UnityEngine.CoreModule
       name: Ch22_1001_Normal
-    second: {fileID: 2800000, guid: 6813658361470e64a9e6300d55d02ab4, type: 3}
+    second: {fileID: 2800000, guid: b79f81e8b0f5fb64f87209bdeaf0122a, type: 3}
   - first:
       type: UnityEngine:Texture2D
       assembly: UnityEngine.CoreModule
       name: Ch22_1001_Specular
-    second: {fileID: 2800000, guid: 48e4fa5ee9d061f4986e8ccbed15e19c, type: 3}
+    second: {fileID: 2800000, guid: 1f2198d5af581e147b7ff2e37c031c4c, type: 3}
   - first:
       type: UnityEngine:Texture2D
       assembly: UnityEngine.CoreModule
       name: Ch22_1002_Diffuse
-    second: {fileID: 2800000, guid: b68436ad38b52f84b95fbbc059fd3071, type: 3}
+    second: {fileID: 2800000, guid: b10fa2c7acf98664c803aa81c03b8fb6, type: 3}
   - first:
       type: UnityEngine:Texture2D
       assembly: UnityEngine.CoreModule
       name: Ch22_1002_Normal
-    second: {fileID: 2800000, guid: aa345bf3762dd27408e00001385c1362, type: 3}
+    second: {fileID: 2800000, guid: 683443149b3bf3b409b06b29224ea743, type: 3}
   materials:
     materialImportMode: 2
     materialName: 0

@@ -13,7 +13,7 @@ ModelImporter:
       type: UnityEngine:Texture2D
       assembly: UnityEngine.CoreModule
       name: akai_diffuse
-    second: {fileID: 2800000, guid: c4f653f8ed6bc4f40ab2bd16d0641fb0, type: 3}
+    second: {fileID: 2800000, guid: bf38bb5fdff5c314fa8ad7e9551d9283, type: 3}
   materials:
     materialImportMode: 2
     materialName: 0

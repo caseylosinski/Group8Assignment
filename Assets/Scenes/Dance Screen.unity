@@ -3928,7 +3928,6 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1154925299}
-  - component: {fileID: 1154925298}
   m_Layer: 0
   m_Name: CharacterPreview
   m_TagString: Untagged
@@ -3936,38 +3935,6 @@ GameObject:
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
---- !u!114 &1154925298
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1154925297}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 63df6bc66592f1b46867bae2c3220a68, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::PreviewLoader
-  spawnPoint: {fileID: 91839029}
-  spawnLocalOffset: {x: 0, y: 0, z: 0}
-  faceCamera: 1
-  flip180: 0
-  baseController: {fileID: 9100000, guid: f2302ca98f6149d47a2284e8dbb96824, type: 2}
-  jumpClips:
-  - {fileID: -203655887218126122, guid: 3535cae1229c2e54f93ecf71b6d5d0dd, type: 3}
-  - {fileID: -203655887218126122, guid: 3535cae1229c2e54f93ecf71b6d5d0dd, type: 3}
-  - {fileID: -203655887218126122, guid: 3535cae1229c2e54f93ecf71b6d5d0dd, type: 3}
-  - {fileID: -203655887218126122, guid: 3535cae1229c2e54f93ecf71b6d5d0dd, type: 3}
-  - {fileID: -203655887218126122, guid: 3535cae1229c2e54f93ecf71b6d5d0dd, type: 3}
-  - {fileID: -203655887218126122, guid: 3535cae1229c2e54f93ecf71b6d5d0dd, type: 3}
-  idleClips:
-  - {fileID: -203655887218126122, guid: 7e0477bb9e7dea841a6bca0e939a9e1a, type: 3}
-  - {fileID: -203655887218126122, guid: 7e0477bb9e7dea841a6bca0e939a9e1a, type: 3}
-  - {fileID: -203655887218126122, guid: 7e0477bb9e7dea841a6bca0e939a9e1a, type: 3}
-  - {fileID: -203655887218126122, guid: 7e0477bb9e7dea841a6bca0e939a9e1a, type: 3}
-  - {fileID: -203655887218126122, guid: 7e0477bb9e7dea841a6bca0e939a9e1a, type: 3}
-  - {fileID: -203655887218126122, guid: 7e0477bb9e7dea841a6bca0e939a9e1a, type: 3}
-  jumpExitDelay: 0.08
 --- !u!4 &1154925299
 Transform:
   m_ObjectHideFlags: 0
